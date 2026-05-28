@@ -1,0 +1,435 @@
+@import url("https://www.dafont.com/pt/philosopher.font?text=Roupas+++++++Acess%F3rios++++Cosm%E9ticos&back=theme"); 
+@import url("https://www.dafont.com/pt/gobold.font");
+
+@font-face {
+    font-family: 'Gobold'; /* Give your font a unique name */
+    src: url('../gobold/Gobold\ Light.otf');
+  }
+
+header{
+    width: auto;
+    height: 80px;
+    background-color: #FFD0E4;
+}
+
+.flex-row-container {
+    /* background: #aaa; */
+    display: flex;
+    flex-direction: row;
+    background-color: #FFD0E4;
+    justify-content: space-between;
+    align-items: center;
+}
+.flex-row-container > div {
+    flex: 1 1 1 1 1 70%; /*grow | shrink | basis */
+    width: 200px;
+    margin: 10px;
+    text-align: center;
+    line-height: center;
+    font-size: 20px;
+    
+}
+
+.flex-row-item {
+  background-color: #fff4e6;
+  border: 1px solid #f76707;
+}
+#roupas *{
+    font-size: 15pt !important;
+    font-family: philosopher;
+       
+}
+#acessorios *{
+    font-size: 15pt !important;
+    font-family: philosopher;
+}
+#cosmeticos *{
+    font-size: 15pt !important;
+    font-family: philosopher;
+}
+
+#logo{
+    width: 80px;
+    height: 70px;
+}
+#sacola{
+    width: 25px;
+    height: 80px;
+}
+#perfil{
+    width: 35px;
+    height: 80px;
+}
+.texto-menu{
+    text-decoration: none !important;
+    text-decoration-color: black !important;
+    color:black !important;
+}
+.banner-inicio{
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    height: 400px;
+    background-size: cover;
+}
+#tituloNovidades{
+    font-family: Gobold;
+    color: #ff86ba;
+    text-align: center;
+    margin-top: 5%;
+    font-weight: bold !important;
+    font-size: 30pt !important;
+}
+
+.novidades-container {
+    /* background: #aaa; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-size: cover;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.novidades-container > div {
+    flex: 1 1 1 50%; /*grow | shrink | basis */
+    margin: 10px;
+    width: 360px;
+
+}
+#seta_veja-mais{
+    margin-left: 94%;
+    text-decoration-color:black ;
+    text-decoration: black !important;
+}
+
+footer {
+	background-color: #FFD0E4;
+	color: black;
+	padding: 20px;
+	text-align: center;
+	margin-top: 50px;
+}
+
+ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+li {
+	display: inline-block;
+	margin: 0 10px;
+}
+
+a {
+	color: black!important;
+	text-decoration: none!important;
+}
+
+#tituloRoupas{
+    font-family: Gobold;
+    color: #ff86ba;
+    text-align: center;
+    margin-top: 5%;
+    font-weight: bold !important;
+    font-size: 50pt !important;
+}
+
+.roupas-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-size: cover;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: 75px;
+    flex-wrap: wrap;
+  }
+  
+  .roupas-container > div {
+    flex: 1 1 1  0%; /*grow | shrink | basis */
+    margin: 30px;
+    width: 360px;
+  }
+
+  #tituloCosmeticos{
+    font-family: Gobold;
+    color: #ff86ba;
+    text-align: center;
+    margin-top: 5%;
+    font-weight: bold !important;
+    font-size: 50pt !important;
+}
+
+.cosmeticos-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-size: cover;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: 75px;
+    flex-wrap: wrap;
+  }
+  
+  .cosmeticos-container > div {
+    flex: 1 1 1  0%; /*grow | shrink | basis */
+    margin: 30px;
+    width: 360px;
+  }
+
+  #tituloAcessorios{
+    font-family: Gobold;
+    color: #ff86ba;
+    text-align: center;
+    margin-top: 5%;
+    font-weight: bold !important;
+    font-size: 50pt !important;
+}
+
+.acessorios-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-size: cover;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: 75px;
+    flex-wrap: wrap;
+  }
+  
+  .acessorios-container > div {
+    flex: 1 1 1  0%; /*grow | shrink | basis */
+    margin: 30px;
+    width: 360px;
+  }
+
+  #tituloSacola{
+    font-family: Gobold;
+    color: black;
+    text-align: center;
+    margin-top: 10%;
+    font-weight: bold !important;
+    font-size: 30pt !important;
+}
+
+#novidades{
+    font-family: Gobold;
+    color: black;
+    text-align: center;
+    margin-top: 10%;
+    font-size: 15pt !important;
+}
+
+.confiraAqui-texto{
+    color: black;
+    text-decoration-color: black !important;
+    
+}
+
+
+
+
+/*PERFIL*/
+.profile-container {
+    display: flex;
+    padding: 20px;
+}
+.profile-info, .orders-info {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-right: 20px;
+}
+.profile-info {
+    flex: 1;
+}
+.orders-info {
+    flex: 2;
+}
+.orders-info table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.orders-info th, .orders-info td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+.orders-info th {
+    background-color: #f4f4f4;
+}
+.orders-info tr:nth-child(even) {
+    background-color: #f9f9f9;
+} 
+
+
+
+
+
+/*DETALHE*/
+.container-mt-5{
+    margin-top: 20px;
+    padding: 20px;
+    
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+}
+
+.row {
+    margin-bottom: 20px;
+    border: 1px solid black;
+}
+
+.col-md-6 {
+    padding: 15px;
+}
+
+.text-descricao{
+    font-family:sans-serif ;
+    margin-top: 10px;
+    font-size: medium;
+}
+
+.img-fluid {
+    width: 80%;
+    height: auto;
+}
+
+
+
+
+
+/* Detalhes do Produto 
+.container {
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+*/
+
+
+
+
+/* Estilo para a Sacola */
+.cart-item {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.cart-item .item-info {
+    display: flex;
+    align-items: center;
+}
+
+.cart-item img {
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.btn-danger {
+    background-color: #ff86ba;
+    border-color: #ff86ba;
+}
+
+.btn-danger:hover {
+    background-color:  #ff86ba;
+    border-color: #ff86ba;
+}
+
+.botao-finalizar{
+    background-color: #ff86ba;
+    border-color: #ff86ba;
+}
+
+#tituloSacola {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#novidades {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.confiraAqui {
+    margin-top: 20px;
+}
+
+.confiraAqui-texto {
+    font-size: 18px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.confiraAqui-texto:hover {
+    text-decoration: underline;
+}
+
+
+/*PERGUNTAS FREQUENTES*/
+.faq-container {
+    border: 2px solid #ff86ba;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #f8f9fa; /* cor de fundo suave */
+    margin-top: 125px;
+}
+.faq {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.faq strong {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 5px; /* espaço entre a pergunta e a resposta */
+}
+#tituloPergunta {
+    font-family: Gobold;
+    color: #ff86ba;
+    margin-bottom: 20px;
+    font-weight: bold !important;
+    font-size: 30pt !important;
+}
+
+
